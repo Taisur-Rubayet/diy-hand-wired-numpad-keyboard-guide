@@ -17,9 +17,6 @@ A one-page guide to building your own 18-key mechanical numpad, from buying the 
 - A tick for every key you solder and every step you finish, and a version for printing
 - The 3D files and the firmware, ready to download
 
-## Use it on your computer
-
-Download the files and open `index.html`. It works without an internet connection. Only the links to other sites need one.
 
 ## Files
 
