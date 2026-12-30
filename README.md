@@ -4,7 +4,7 @@ A one-page guide to building your own 18-key mechanical numpad, from buying the 
 
 ![Build a NumPad](images/share.jpg)
 
-**Open the guide:** https://taisur-rubayet.github.io/numpad-guide/
+ [**Open the guide:**](https://taisur-rubayet.github.io/diy-hand-wired-numpad-keyboard-guide/)
 
 ## What is on the page
 
