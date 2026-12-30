@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build a NumPad: a hand-wired keyboard guide in 9 steps</title>
+  <meta name="description" content="Build your own 18-key mechanical numpad: parts, 3D files, wiring, firmware and testing, one step at a time.">
+  <meta name="author" content="Taisur Rubayet">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Build a NumPad">
+  <meta property="og:description" content="A hand-wired 18-key numpad in 9 steps: parts, 3D files, wiring, firmware and testing.">
+  <meta property="og:url" content="https://taisur-rubayet.github.io/numpad-guide/">
+  <meta property="og:image" content="https://taisur-rubayet.github.io/numpad-guide/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero" id="top" tabindex="-1">
+  <button type="button" id="language" class="language"></button>
+  <div class="hero-text">
+    <h1>Build a numpad with your own hands</h1>
+    <p>18 keys, a 3D-printed case, wires you solder yourself and a board you program.</p>
+    <a class="go" href="#step-1"><span class="cap"><span>1</span></span>Start with step 1</a>
+  </div>
+  <div class="model">
+    <canvas id="model" tabindex="0" role="img" aria-label="3D model of the numpad: case, board, plate, switches and keycaps. Turn it with the arrow keys."></canvas>
+    <img src="images/finished.jpg" width="1181" height="1400" alt="The finished numpad with blue keycaps">
+    <label class="open">Closed <input type="range" id="open" min="0" max="100" value="0" aria-label="Open the numpad to see inside"> Open</label>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="side" aria-label="Steps">
+    <div id="menu" class="pad"></div>
+    <p id="now" class="now" aria-live="off"></p>
+    <p id="finished" class="finished" role="status"></p>
+    <p class="tip">The keys 0 to 9 on your keyboard work too. Use + and − for the next and previous step.</p>
+  </nav>
+
+  <main>
+    <section class="how">
+      <h2>How it works</h2>
+      <p>A numpad is a grid of switches. The board checks the grid one line at a time. When you press a key, its row and its column touch, so the board knows which key it was and tells the computer.</p>
+      <dl class="layers">
+        <div><dt>Keycaps</dt><dd>The part you touch</dd></div>
+        <div><dt>Switches</dt><dd>One under each key</dd></div>
+        <div><dt>Plate</dt><dd>Holds the switches in place</dd></div>
+        <div><dt>Board</dt><dd>Reads the keys and talks to the computer</dd></div>
+        <div><dt>Case</dt><dd>Keeps the wiring safe</dd></div>
+      </dl>
+      <button type="button" id="print" class="print">Print the guide</button>
+    </section>
+
+    <section class="step" id="step-1" tabindex="-1">
+      <span class="cap no"><span>1</span></span>
+      <h2>Gather the parts</h2>
+      <p>Tick what you already have. This page remembers your list.</p>
+      <table id="parts" class="parts">
+        <tbody>
+          <tr><th scope="col">Part</th><th scope="col">Quantity</th></tr>
+          <tr><td><label><input type="checkbox" value="switches"> MX-style switches, any colour</label></td><td>18</td></tr>
+          <tr><td><label><input type="checkbox" value="caps"> Keycaps for a numpad</label></td><td>18</td></tr>
+          <tr><td><label><input type="checkbox" value="stabilizer"> Plate-mounted stabilizers, 2u size</label></td><td>2</td></tr>
+          <tr><td><label><input type="checkbox" value="board"> Pro Micro board, ATmega32U4, 5 V, USB-C</label></td><td>1</td></tr>
+          <tr><td><label><input type="checkbox" value="diodes"> 1N4148 diodes</label></td><td>18</td></tr>
+          <tr><td><label><input type="checkbox" value="wire"> Thin insulated wire, 24 AWG</label></td><td>About 2 m</td></tr>
+          <tr><td><label><input type="checkbox" value="plate"> 3D-printed plate</label></td><td>1</td></tr>
+          <tr><td><label><input type="checkbox" value="case"> 3D-printed case</label></td><td>1</td></tr>
+          <tr><td><label><input type="checkbox" value="screws"> M2 self-tapping screws, 6 to 10 mm long</label></td><td>5</td></tr>
+          <tr><td><label><input type="checkbox" value="cable"> USB-C data cable</label></td><td>1</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="col">Tool</th><th scope="col">Quantity</th></tr>
+          <tr><td><label><input type="checkbox" value="iron"> Soldering iron</label></td><td>1</td></tr>
+          <tr><td><label><input type="checkbox" value="solder"> Solder</label></td><td>A little</td></tr>
+          <tr><td><label><input type="checkbox" value="cutter"> Wire cutter</label></td><td>1</td></tr>
+          <tr><td><label><input type="checkbox" value="driver"> Small screwdriver</label></td><td>1</td></tr>
+        </tbody>
+      </table>
+      <p id="have" class="have" role="status"></p>
+      <p>Also useful, but not required: electrical tape and a multimeter to check your joints.</p>
+      <details>
+        <summary>Before you buy</summary>
+        <ul>
+          <li><strong>Board:</strong> choose the Pro Micro with the ATmega32U4 chip, 5 V and 16 MHz. The firmware here is made for that one.</li>
+          <li><strong>Switches:</strong> red ones move smoothly, brown ones have a small bump, and blue ones click. Pick one kind or mix them.</li>
+          <li><strong>Keycaps:</strong> you need 16 normal ones, a wide 0 and a tall Enter. A numpad set is enough, so there is no need for a full keyboard set.</li>
+          <li><strong>Stabilizers:</strong> they keep the two long keys, Enter and 0, from tilting. Choose the kind that clips into the plate.</li>
+          <li><strong>Extra parts:</strong> buy a few more diodes and one or two more switches. They are easy to lose or damage.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="step" id="step-2" tabindex="-1">
+      <span class="cap no"><span>2</span></span>
+      <h2>Plan the keys</h2>
+      <p>Decide where each key goes before you print anything, because the holes in the plate follow the layout.</p>
+      <ol>
+        <li>Open <a href="http://www.keyboard-layout-editor.com/">Keyboard Layout Editor</a> and go to the Raw data tab.</li>
+        <li>Paste in the <a href="files/layout-data.txt" download>layout data</a> to get this same numpad.</li>
+        <li>Move, add or remove keys if you want something different.</li>
+      </ol>
+      <p class="aside">Building the same numpad? Skip this step. The files in step 3 are ready to print.</p>
+    </section>
+
+    <section class="step" id="step-3" tabindex="-1">
+      <span class="cap no"><span>3</span></span>
+      <h2>Print the plate and case</h2>
+      <p>The plate was drawn with <a href="http://builder.swillkb.com/">Plate Builder</a> from the layout, then made solid in <a href="https://www.tinkercad.com/">Tinkercad</a> together with the case. No printer? Send both files to a 3D printing shop, as was done here.</p>
+      <ul class="files">
+        <li><a href="files/numpad-plate.stl" download>Plate</a><span>STL, 76.2 × 95.25 mm, 1.5 mm thick</span></li>
+        <li><a href="files/numpad-case.stl" download>Case</a><span>STL, 17 mm high, with a USB-C opening</span></li>
+        <li><a href="files/plate-cutout.svg" download>Plate outline</a><span>SVG, for changing the design</span></li>
+      </ul>
+      <details>
+        <summary>Print settings to start with</summary>
+        <ul>
+          <li>PLA or PETG, with 0.2 mm layers.</li>
+          <li>Lay the plate flat. It is thin, so let it cool before you take it off the bed.</li>
+          <li>Print the case with the open side up. It stands on 1 mm high feet, so turn on supports under the floor.</li>
+          <li>These are common starting values. A printing shop will know what suits its own printer.</li>
+        </ul>
+      </details>
+      <p class="aside">Before you go on, push one switch into the plate. It should click in and hold.</p>
+    </section>
+
+    <section class="step" id="step-4" tabindex="-1">
+      <span class="cap no"><span>4</span></span>
+      <h2>Fit the switches</h2>
+      <ol>
+        <li>Clip in the two stabilizers first, one for Enter and one for 0.</li>
+        <li>Press all 18 switches into the plate from the top until they click.</li>
+        <li>Turn the plate over and check that no pin is bent.</li>
+      </ol>
+      <figure><img src="images/switches.jpg" width="1200" height="1390" loading="lazy" alt="Red, brown, blue and purple switches in the white plate, with a stabilizer around the purple Enter switch"><figcaption>All 18 switches in place. This build has a stabilizer only under Enter, around the purple switch.</figcaption></figure>
+    </section>
+
+    <section class="step" id="step-5" tabindex="-1">
+      <span class="cap no"><span>5</span></span>
+      <h2>Solder the grid</h2>
+      <p>This is the longest step. You work from the back, so the picture is flipped: column 0 is on the right. <strong>Tap a key to see its two wires.</strong></p>
+      <figure class="wide"><div id="wiring" class="wiring"></div><figcaption id="trace" role="status"></figcaption></figure>
+      <div class="solder"><label class="end"><input type="checkbox" id="soldered"> <span id="soldered-text"></span></label><p id="soldered-count" role="status"></p></div>
+      <ol>
+        <li>Solder one diode to each switch. The striped end faces the row wire.</li>
+        <li>Join the diodes of each row with one row wire.</li>
+        <li>Join the other pins of each column with one column wire.</li>
+        <li>Check that no row wire touches a column wire where they cross.</li>
+      </ol>
+      <h3>How to make a good joint</h3>
+      <ol>
+        <li>Set the iron to about 350 °C and wipe its tip clean.</li>
+        <li>Hold the tip against the pin and the wire together for a second or two, so both get hot.</li>
+        <li>Touch the solder to the hot metal, not to the tip. Use just enough to cover the pin.</li>
+        <li>Take the solder away first, then the iron. Keep everything still until it sets.</li>
+      </ol>
+      <figure class="wide joints">
+        <svg viewBox="0 0 660 190" role="img" aria-label="Three solder joints: a good one shaped like a small hill, one with too little solder, and one with a ball that does not hold">
+          <g><path class="board" d="M30 120h160v16H30z"/><path class="pad" d="M75 114h70v6H75z"/><path class="tin" d="M78 114Q104 104 106 62h8Q116 104 142 114z"/><path class="leg" d="M106 40h8v108h-8z"/><text x="110" y="174">Good: a small hill</text></g>
+          <g><path class="board" d="M250 120h160v16H250z"/><path class="pad" d="M295 114h70v6h-70z"/><path class="tin" d="M318 114q6-3 8-9h8q2 6 8 9z"/><path class="leg" d="M326 40h8v108h-8z"/><text x="330" y="174">Too little solder</text></g>
+          <g><path class="board" d="M470 120h160v16H470z"/><path class="pad" d="M515 114h70v6h-70z"/><circle class="tin" cx="550" cy="84" r="24"/><path class="leg" d="M546 40h8v108h-8z"/><text x="550" y="174">A ball: heat it again</text></g>
+        </svg>
+      </figure>
+      <p>Do not stay on one pin for more than about three seconds, because the plastic of the switch can melt. If a joint fails, let it cool and try again.</p>
+      <details>
+        <summary>Why does every key need a diode?</summary>
+        <p>A diode lets current pass in one direction only. Without diodes, holding three keys at once can make a fourth one appear that nobody pressed. With a diode on every key, the board always sees the right ones.</p>
+      </details>
+      <p class="warn"><strong>Stay safe.</strong> Solder where air moves, keep the USB cable unplugged, and let a joint cool before you touch it.</p>
+      <figure><img src="images/wiring.jpg" width="983" height="1400" loading="lazy" alt="The back of the plate with diodes and coloured wires running to the board in the case"><figcaption>The real wiring. It does not have to be pretty.</figcaption></figure>
+    </section>
+
+    <section class="step" id="step-6" tabindex="-1">
+      <span class="cap no"><span>6</span></span>
+      <h2>Connect the board</h2>
+      <p>Run one wire from each row and each column to the Pro Micro. That is nine wires for 18 keys. The firmware expects exactly these pins.</p>
+      <table class="pins"><thead><tr><th scope="col">Wire</th><th scope="col">Pin on the board</th><th scope="col">Name in the firmware</th></tr></thead><tbody id="pins"></tbody></table>
+      <ul class="plain">
+        <li>The pin numbers are printed on the board next to the holes. They are not in order, so read each one before you solder.</li>
+        <li>Leave the wires long enough to lift the plate out of the case later.</li>
+        <li>Keep bare wires and joints away from the board. A piece of electrical tape between them helps.</li>
+        <li>With a multimeter, check now that each wire reaches its pin and that no two pins touch.</li>
+      </ul>
+    </section>
+
+    <section class="step" id="step-7" tabindex="-1">
+      <span class="cap no"><span>7</span></span>
+      <h2>Load the firmware</h2>
+      <p>The firmware is the small program that turns a key press into a character.</p>
+      <ol>
+        <li>Download the <a href="files/diynumpadbytr.hex" download>numpad firmware</a> and install <a href="https://github.com/qmk/qmk_toolbox">QMK Toolbox</a>.</li>
+        <li>Open the firmware file in QMK Toolbox and choose ATmega32U4 as the chip.</li>
+        <li>Tick Auto-Flash, so that loading starts by itself.</li>
+        <li>Plug in the board. Briefly connect RST to GND twice to make it ready for loading.</li>
+        <li>Wait for the success message, then unplug the board and plug it in again.</li>
+      </ol>
+      <p class="aside">The board stays ready for only about eight seconds. If nothing happens, connect RST to GND twice again.</p>
+      <details>
+        <summary>The board does not show up in QMK Toolbox</summary>
+        <p>On Windows, choose Install Drivers from the Tools menu in QMK Toolbox and try again. Also check that your cable can carry data and does not only charge.</p>
+      </details>
+      <details>
+        <summary>Change what the keys do</summary>
+        <p>Rebuild the firmware at <a href="https://kbfirmware.com/">kbfirmware.com</a> with the pins from step 6, or edit the <a href="files/keymap.c" download>keymap</a> in the <a href="files/diynumpadbytr.zip" download>full source</a> (5.4 MB).</p>
+      </details>
+    </section>
+
+    <section class="step" id="step-8" tabindex="-1">
+      <span class="cap no"><span>8</span></span>
+      <h2>Test every key</h2>
+      <p>Test before you close the case, while the wires are easy to reach. Plug in the numpad, start the test and press each key once.</p>
+      <div class="test">
+        <div id="test-pad" class="pad"></div>
+        <div>
+          <button type="button" id="test-start" class="button">Start the test</button>
+          <p id="test-text" role="status">Any keyboard with these keys works, so you can try it now.</p>
+        </div>
+      </div>
+      <p>A key that stays dark needs another look. Most often it is a loose joint.</p>
+    </section>
+
+    <section class="step" id="step-9" tabindex="-1">
+      <span class="cap no"><span>9</span></span>
+      <h2>Close it up</h2>
+      <ol>
+        <li>Unplug the cable.</li>
+        <li>Line up the USB port with the opening in the case.</li>
+        <li>Lower the plate and fasten it with five screws.</li>
+        <li>Push on the keycaps. Missing a symbol? Draw it with a marker, like ⌫, + and = here.</li>
+      </ol>
+      <div class="pair">
+        <figure><img src="images/usb-c.jpg" width="1200" height="1083" loading="lazy" alt="The back of the numpad with its USB-C port"><figcaption>The USB-C port in the back wall</figcaption></figure>
+        <figure><img src="images/ducks.jpg" width="1200" height="1346" loading="lazy" alt="The finished numpad with small toy ducks on the keys"><figcaption>Done, and already in use</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="help" id="help">
+      <h2>When something does not work</h2>
+      <dl>
+        <div><dt>The computer does not see it</dt><dd>Try another USB cable or port. Some cables only charge.</dd></div>
+        <div><dt>One key is dead</dt><dd>Check its two solder joints and its diode. The stripe must face the row wire.</dd></div>
+        <div><dt>A whole row or column is dead</dt><dd>Check the wire from that line to the board.</dd></div>
+        <div><dt>The wrong character appears</dt><dd>Two wires are probably swapped. Compare them with the table in step 6.</dd></div>
+        <div><dt>Two keys react to one press</dt><dd>Look for solder or bare wire that touches where it should not.</dd></div>
+        <div><dt>One press types twice</dt><dd>Solder that switch again. If it stays, raise DEBOUNCING_DELAY in config.h, which is now 5.</dd></div>
+      </dl>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <p>Designed and built by Taisur Rubayet.</p>
+  <p>Made with <a href="http://www.keyboard-layout-editor.com/">Keyboard Layout Editor</a>, <a href="http://builder.swillkb.com/">Plate Builder</a>, <a href="https://www.tinkercad.com/">Tinkercad</a>, <a href="https://kbfirmware.com/">Keyboard Firmware Builder</a> and <a href="https://qmk.fm/">QMK</a>. QMK is under the <a href="files/qmk-licence-gpl2.txt">GNU GPL 2.0 or later</a>.</p>
+</footer>
+
+<div class="bar">
+  <button type="button" id="bar-back" aria-label="Previous step">−</button>
+  <button type="button" id="bar-open"></button>
+  <button type="button" id="bar-next" aria-label="Next step">+</button>
+</div>
+<dialog id="sheet" class="sheet" aria-label="All steps">
+  <div id="sheet-menu" class="pad"></div>
+  <ol id="sheet-list"></ol>
+  <button type="button" id="sheet-close" class="button">Close</button>
+</dialog>
+
+<script src="data/models.js"></script>
+<script src="js/keys.js"></script>
+<script src="js/model.js"></script>
+<script src="data/bangla.js"></script>
+<script src="js/language.js"></script>
+<script src="js/guide.js"></script>
+</body>
+</html>

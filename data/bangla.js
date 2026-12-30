@@ -1,0 +1,163 @@
+window.BANGLA = {
+  // Top
+  "Build a NumPad: a hand-wired keyboard guide in 9 steps": "নিজের নামপ্যাড বানান: ৯ ধাপের গাইড",
+  "Build a numpad with your own hands": "নিজের হাতে নামপ্যাড বানান",
+  "18 keys, a 3D-printed case, wires you solder yourself and a board you program.": "18টি কি, 3D প্রিন্ট করা কেস, নিজের হাতে ঝালাই করা তার আর নিজের প্রোগ্রাম করা বোর্ড।",
+  "1Start with step 1": "<1></1>ধাপ 1 থেকে শুরু করুন",
+  "Closed Open": "বন্ধ <1></1> খোলা",
+  "3D model of the numpad: case, board, plate, switches and keycaps. Turn it with the arrow keys.": "নামপ্যাডের 3D মডেল: কেস, বোর্ড, প্লেট, সুইচ আর কিক্যাপ। তীর চিহ্নের কি দিয়ে ঘোরান।",
+  "The finished numpad with blue keycaps": "নীল কিক্যাপসহ তৈরি নামপ্যাড",
+  "Open the numpad to see inside": "ভেতরটা দেখতে নামপ্যাড খুলুন",
+
+  // Menu
+  "Steps": "ধাপ", "All steps": "সব ধাপ", "Previous step": "আগের ধাপ", "Next step": "পরের ধাপ", "Back to the top": "শুরুতে ফিরুন",
+  "Step {n}: {title}": "ধাপ {n}: {title}", "Step {n} of {m}": "ধাপ {n}, মোট {m}", "{n} of {m}: {title}": "{n}/{m}: {title}",
+  "Start here": "এখান থেকে শুরু", "Press 1 on your keyboard": "কিবোর্ডে 1 চাপুন", "Close": "বন্ধ করুন",
+  "The keys 0 to 9 on your keyboard work too. Use + and − for the next and previous step.": "আপনার কিবোর্ডের 0 থেকে 9 কি-ও কাজ করে। পরের আর আগের ধাপে যেতে + আর − চাপুন।",
+  "I finished this step": "এই ধাপ শেষ করেছি", "{n} of {m} steps finished": "{m}টির মধ্যে {n}টি ধাপ শেষ", "finished": "শেষ",
+  "Print the guide": "গাইড প্রিন্ট করুন",
+
+  // How it works
+  "How it works": "যেভাবে কাজ করে",
+  "A numpad is a grid of switches. The board checks the grid one line at a time. When you press a key, its row and its column touch, so the board knows which key it was and tells the computer.": "নামপ্যাড আসলে সারি আর কলামে সাজানো কিছু সুইচ। বোর্ড এক এক করে প্রতিটি লাইন পরীক্ষা করে। কোনো কি চাপলে তার সারি আর কলাম জোড়া লাগে। তখন বোর্ড বুঝতে পারে কোন কি চাপা হয়েছে, আর কম্পিউটারকে জানায়।",
+  "Keycaps": "কিক্যাপ", "The part you touch": "যে অংশে আঙুল লাগে", "Switches": "সুইচ", "One under each key": "প্রতিটি কি-র নিচে একটি",
+  "Plate": "প্লেট", "Holds the switches in place": "সুইচগুলো ধরে রাখে", "Board": "বোর্ড", "Reads the keys and talks to the computer": "কি পড়ে আর কম্পিউটারকে জানায়",
+  "Case": "কেস", "Keeps the wiring safe": "ভেতরের তার নিরাপদ রাখে",
+
+  // 1
+  "Gather the parts": "যন্ত্রাংশ জোগাড় করুন",
+  "Tick what you already have. This page remembers your list.": "যা আছে তাতে টিক দিন। এই পেজ আপনার তালিকা মনে রাখবে।",
+  "Part": "যন্ত্রাংশ", "Quantity": "পরিমাণ",
+  "MX-style switches, any colour": "<1></1> MX ধরনের সুইচ, যেকোনো রঙের",
+  "Keycaps for a numpad": "<1></1> নামপ্যাডের কিক্যাপ",
+  "Plate-mounted stabilizers, 2u size": "<1></1> প্লেটে বসানোর স্ট্যাবিলাইজার, 2u মাপের",
+  "Pro Micro board, ATmega32U4, 5 V, USB-C": "<1></1> Pro Micro বোর্ড, ATmega32U4, 5 V, USB-C",
+  "1N4148 diodes": "<1></1> 1N4148 ডায়োড",
+  "Thin insulated wire, 24 AWG": "<1></1> প্লাস্টিকে মোড়ানো সরু তার, 24 AWG",
+  "3D-printed plate": "<1></1> 3D প্রিন্ট করা প্লেট",
+  "3D-printed case": "<1></1> 3D প্রিন্ট করা কেস",
+  "M2 self-tapping screws, 6 to 10 mm long": "<1></1> M2 সেলফ-ট্যাপিং স্ক্রু, 6 থেকে 10 mm লম্বা",
+  "USB-C data cable": "<1></1> USB-C ডেটা কেবল",
+  "Soldering iron": "<1></1> সোল্ডারিং আয়রন",
+  "Solder": "<1></1> সোল্ডার",
+  "Wire cutter": "<1></1> তার কাটার যন্ত্র",
+  "Small screwdriver": "<1></1> ছোট স্ক্রু ড্রাইভার",
+  "Tool": "যন্ত্রপাতি", "About 2 m": "প্রায় 2 মিটার", "A little": "অল্প",
+  "You have everything.": "আপনার সব আছে।", "{n} of {m} ready": "{m}টির মধ্যে {n}টি আছে",
+  "Any switches of the same shape will do; the mix here was for fun.": "একই আকারের যেকোনো সুইচ চলবে; এখানে শখ করে কয়েক রকম মেশানো হয়েছে।",
+
+  "Also useful, but not required: electrical tape and a multimeter to check your joints.": "না হলেও চলে, তবে থাকলে সুবিধা: ইলেকট্রিক টেপ আর ঝালাই পরীক্ষার জন্য মাল্টিমিটার।",
+  "Before you buy": "কেনার আগে",
+  "Board: choose the Pro Micro with the ATmega32U4 chip, 5 V and 16 MHz. The firmware here is made for that one.": "<1>বোর্ড:</1> ATmega32U4 চিপের 5 V, 16 MHz Pro Micro নিন। এখানকার ফার্মওয়্যার সেটির জন্যই বানানো।",
+  "Switches: red ones move smoothly, brown ones have a small bump, and blue ones click. Pick one kind or mix them.": "<1>সুইচ:</1> লাল সুইচ মসৃণভাবে নামে, বাদামিতে হালকা একটা ধাক্কা লাগে, আর নীলে ক্লিক শব্দ হয়। এক রকম নিন, বা মিশিয়ে নিন।",
+  "Keycaps: you need 16 normal ones, a wide 0 and a tall Enter. A numpad set is enough, so there is no need for a full keyboard set.": "<1>কিক্যাপ:</1> 16টি সাধারণ, একটি চওড়া 0 আর একটি লম্বা Enter লাগবে। নামপ্যাডের সেট হলেই চলে, পুরো কিবোর্ডের সেট লাগে না।",
+  "Stabilizers: they keep the two long keys, Enter and 0, from tilting. Choose the kind that clips into the plate.": "<1>স্ট্যাবিলাইজার:</1> Enter আর 0, এই দুই লম্বা কি যেন কাত না হয় সেজন্য লাগে। প্লেটে ক্লিপ হয়ে বসে এমনটি নিন।",
+  "Extra parts: buy a few more diodes and one or two more switches. They are easy to lose or damage.": "<1>বাড়তি যন্ত্রাংশ:</1> কয়েকটি ডায়োড আর এক-দুটি সুইচ বেশি কিনুন। এগুলো সহজেই হারায় বা নষ্ট হয়।",
+
+  // 2
+  "Plan the keys": "কি সাজানোর পরিকল্পনা",
+  "Decide where each key goes before you print anything, because the holes in the plate follow the layout.": "প্রিন্ট করার আগেই ঠিক করুন কোন কি কোথায় বসবে, কারণ প্লেটের ছিদ্র সেই অনুযায়ী হয়।",
+  "Open Keyboard Layout Editor and go to the Raw data tab.": "<1>Keyboard Layout Editor</1> খুলে Raw data ট্যাবে যান।",
+  "Paste in the layout data to get this same numpad.": "হুবহু এই নামপ্যাড পেতে <1>লেআউট ডেটা</1> সেখানে পেস্ট করুন।",
+  "Move, add or remove keys if you want something different.": "অন্য রকম চাইলে কি সরান, যোগ করুন বা বাদ দিন।",
+  "Building the same numpad? Skip this step. The files in step 3 are ready to print.": "হুবহু এটাই বানাচ্ছেন? তাহলে এই ধাপ বাদ দিন। ধাপ 3-এর ফাইলগুলো প্রিন্টের জন্য তৈরি।",
+
+  // 3
+  "Print the plate and case": "প্লেট আর কেস প্রিন্ট করুন",
+  "The plate was drawn with Plate Builder from the layout, then made solid in Tinkercad together with the case. No printer? Send both files to a 3D printing shop, as was done here.": "লেআউট থেকে <1>Plate Builder</1> দিয়ে প্লেট আঁকা হয়েছে। তারপর <2>Tinkercad</2>-এ প্লেট আর কেসের 3D মডেল বানানো হয়েছে। প্রিন্টার নেই? ফাইল দুটি 3D প্রিন্টের দোকানে দিন, এখানেও তাই করা হয়েছে।",
+  "STL, 76.2 × 95.25 mm, 1.5 mm thick": "STL, 76.2 × 95.25 mm, 1.5 mm পুরু", "STL, 17 mm high, with a USB-C opening": "STL, 17 mm উঁচু, USB-C পোর্টের ফাঁকসহ",
+  "Plate outline": "প্লেটের নকশা", "SVG, for changing the design": "SVG, ডিজাইন বদলাতে চাইলে",
+  "Print settings to start with": "প্রিন্টের শুরুর সেটিং",
+  "PLA or PETG, with 0.2 mm layers.": "PLA বা PETG, 0.2 mm লেয়ার।",
+  "Lay the plate flat. It is thin, so let it cool before you take it off the bed.": "প্লেট শুইয়ে প্রিন্ট করুন। এটি পাতলা, তাই ঠান্ডা হওয়ার পর বেড থেকে তুলুন।",
+  "Print the case with the open side up. It stands on 1 mm high feet, so turn on supports under the floor.": "কেসের খোলা দিক ওপরে রেখে প্রিন্ট করুন। কেসের নিচে 1 mm উঁচু পায়া আছে, তাই তলার নিচে সাপোর্ট চালু রাখুন।",
+  "These are common starting values. A printing shop will know what suits its own printer.": "এগুলো সাধারণ শুরুর মান। প্রিন্টের দোকান তাদের প্রিন্টারের জন্য কোনটি ভালো তা জানবে।",
+  "Before you go on, push one switch into the plate. It should click in and hold.": "পরের ধাপে যাওয়ার আগে প্লেটে একটি সুইচ চেপে বসান। ক্লিক করে শক্তভাবে আটকে থাকার কথা।",
+
+  // 4
+  "Fit the switches": "সুইচ বসান",
+  "Clip in the two stabilizers first, one for Enter and one for 0.": "আগে দুটি স্ট্যাবিলাইজার বসান, একটি Enter-এর জায়গায়, একটি 0-এর জায়গায়।",
+  "Press all 18 switches into the plate from the top until they click.": "ওপর থেকে 18টি সুইচ চাপ দিয়ে বসান, ক্লিক শব্দ হওয়া পর্যন্ত।",
+  "Turn the plate over and check that no pin is bent.": "প্লেট উল্টে দেখুন কোনো পিন বেঁকে গেছে কি না।",
+  "Red, brown, blue and purple switches in the white plate, with a stabilizer around the purple Enter switch": "সাদা প্লেটে লাল, বাদামি, নীল আর বেগুনি সুইচ, বেগুনি Enter সুইচের দুই পাশে স্ট্যাবিলাইজার",
+  "All 18 switches in place. This build has a stabilizer only under Enter, around the purple switch.": "18টি সুইচই বসানো হয়েছে। এই নামপ্যাডে শুধু Enter-এর নিচে, বেগুনি সুইচের দুই পাশে স্ট্যাবিলাইজার আছে।",
+
+  // 5
+  "Solder the grid": "সারি আর কলাম ঝালাই করুন",
+  "This is the longest step. You work from the back, so the picture is flipped: column 0 is on the right. Tap a key to see its two wires.": "এই ধাপেই সবচেয়ে বেশি সময় লাগে। কাজ হয় পেছন দিক থেকে, তাই ছবিটি উল্টো: কলাম 0 ডান দিকে। <1>কোনো কি-তে চাপ দিলে তার দুটি তার দেখা যাবে।</1>",
+  "Wiring seen from the back of the plate": "প্লেটের পেছন থেকে দেখা তারের সংযোগ", "Show the wires of {key}": "{key} কি-র তার দেখান",
+  "Row": "সারি", "Column": "কলাম", "pin": "পিন",
+  "{key} joins row {r} (pin {rp}) and column {c} (pin {cp}). No other key joins the same two.": "{key} যুক্ত করে সারি {r} (পিন {rp}) আর কলাম {c} (পিন {cp})। অন্য কোনো কি এই দুটিকে একসাথে যুক্ত করে না।",
+  "Solder one diode to each switch. The striped end faces the row wire.": "প্রতিটি সুইচে একটি করে ডায়োড ঝালাই করুন। দাগ দেওয়া মাথাটি সারির তারের দিকে থাকবে।",
+  "Join the diodes of each row with one row wire.": "প্রতিটি সারির ডায়োডগুলো একটি তার দিয়ে জুড়ুন।",
+  "Join the other pins of each column with one column wire.": "প্রতিটি কলামের সুইচের অন্য পিনগুলো একটি তার দিয়ে জুড়ুন।",
+  "Check that no row wire touches a column wire where they cross.": "সারি আর কলামের তার যেখানে একে অন্যের ওপর দিয়ে গেছে, সেখানে যেন লেগে না যায়, দেখে নিন।",
+  "Stay safe. Solder where air moves, keep the USB cable unplugged, and let a joint cool before you touch it.": "<1>সাবধান।</1> বাতাস চলাচল করে এমন জায়গায় ঝালাই করুন, USB কেবল খুলে রাখুন, আর ঝালাই ঠান্ডা না হলে হাত দেবেন না।",
+  "The back of the plate with diodes and coloured wires running to the board in the case": "প্লেটের পেছনে ডায়োড আর রঙিন তার, যা কেসের ভেতরের বোর্ডে গেছে",
+  "The real wiring. It does not have to be pretty.": "আসল নামপ্যাডের তার। দেখতে সুন্দর না হলেও চলে।",
+
+  "{key} is soldered": "{key} ঝালাই হয়েছে", "{n} of 18 keys soldered": "18টির মধ্যে {n}টি কি ঝালাই হয়েছে", "All 18 keys are soldered.": "18টি কি-ই ঝালাই হয়েছে।",
+  "How to make a good joint": "ভালো ঝালাই যেভাবে করবেন",
+  "Set the iron to about 350 °C and wipe its tip clean.": "আয়রন প্রায় 350 °C-তে গরম করুন আর মাথা মুছে পরিষ্কার করুন।",
+  "Hold the tip against the pin and the wire together for a second or two, so both get hot.": "আয়রনের মাথা পিন আর তারে একসাথে এক-দুই সেকেন্ড ধরে রাখুন, যাতে দুটিই গরম হয়।",
+  "Touch the solder to the hot metal, not to the tip. Use just enough to cover the pin.": "সোল্ডার আয়রনের মাথায় নয়, গরম পিন আর তারে ছোঁয়ান। পিন ঢাকতে যতটুকু লাগে ততটুকুই দিন।",
+  "Take the solder away first, then the iron. Keep everything still until it sets.": "আগে সোল্ডার সরান, তারপর আয়রন। জমে শক্ত না হওয়া পর্যন্ত কিছু নাড়াবেন না।",
+  "Three solder joints: a good one shaped like a small hill, one with too little solder, and one with a ball that does not hold": "তিন রকম ঝালাই: ছোট টিলার মতো ভালো ঝালাই, খুব কম সোল্ডার, আর বলের মতো গোল হয়ে থাকা দুর্বল ঝালাই",
+  "Good: a small hill": "ভালো: ছোট টিলার মতো", "Too little solder": "সোল্ডার কম", "A ball: heat it again": "গোল বল: আবার গরম করুন",
+  "Do not stay on one pin for more than about three seconds, because the plastic of the switch can melt. If a joint fails, let it cool and try again.": "এক পিনে তিন সেকেন্ডের বেশি আয়রন ধরে রাখবেন না, সুইচের প্লাস্টিক গলে যেতে পারে। ঝালাই ঠিক না হলে ঠান্ডা হতে দিন, তারপর আবার করুন।",
+  "Why does every key need a diode?": "প্রতিটি কি-তে ডায়োড লাগে কেন?",
+  "A diode lets current pass in one direction only. Without diodes, holding three keys at once can make a fourth one appear that nobody pressed. With a diode on every key, the board always sees the right ones.": "ডায়োড দিয়ে বিদ্যুৎ শুধু এক দিকে যায়। ডায়োড না থাকলে একসাথে তিনটি কি চেপে ধরলে চতুর্থ একটি কি-ও চাপা হয়েছে বলে মনে হতে পারে। প্রতিটি কি-তে ডায়োড থাকলে বোর্ড সব সময় ঠিক কি-গুলোই চেনে।",
+
+  // 6
+  "Connect the board": "বোর্ড জুড়ুন",
+  "Run one wire from each row and each column to the Pro Micro. That is nine wires for 18 keys. The firmware expects exactly these pins.": "প্রতিটি সারি আর কলাম থেকে একটি করে তার Pro Micro-তে নিন। মানে 18টি কি-র জন্য মাত্র 9টি তার। ফার্মওয়্যার ঠিক এই পিনগুলোই খোঁজে।",
+  "Wire": "তার", "Pin on the board": "বোর্ডের পিন", "Name in the firmware": "ফার্মওয়্যারে নাম",
+
+  "The pin numbers are printed on the board next to the holes. They are not in order, so read each one before you solder.": "বোর্ডে ছিদ্রের পাশেই পিনের নম্বর লেখা থাকে। নম্বরগুলো পরপর সাজানো নয়, তাই ঝালাইয়ের আগে প্রতিটি পড়ে নিন।",
+  "Leave the wires long enough to lift the plate out of the case later.": "তার একটু লম্বা রাখুন, যাতে পরে প্লেট কেস থেকে তোলা যায়।",
+  "Keep bare wires and joints away from the board. A piece of electrical tape between them helps.": "খোলা তার আর ঝালাই যেন বোর্ডে না লাগে। মাঝে এক টুকরো ইলেকট্রিক টেপ দিলে ভালো হয়।",
+  "With a multimeter, check now that each wire reaches its pin and that no two pins touch.": "মাল্টিমিটার থাকলে এখনই দেখুন প্রতিটি তার ঠিক পিনে গেছে কি না, আর কোনো দুটি পিন একটার সঙ্গে আরেকটা লেগে আছে কি না।",
+
+  // 7
+  "Load the firmware": "ফার্মওয়্যার ঢোকান",
+  "The firmware is the small program that turns a key press into a character.": "ফার্মওয়্যার একটি ছোট প্রোগ্রাম। কি চাপলে কোন অক্ষর লেখা হবে, তা এটিই ঠিক করে।",
+  "Download the numpad firmware and install QMK Toolbox.": "<1>নামপ্যাডের ফার্মওয়্যার</1> ডাউনলোড করুন আর <2>QMK Toolbox</2> ইনস্টল করুন।",
+  "Open the firmware file in QMK Toolbox and choose ATmega32U4 as the chip.": "QMK Toolbox-এ ফার্মওয়্যার ফাইলটি খুলুন আর চিপ হিসেবে ATmega32U4 বেছে নিন।",
+  "Plug in the board. Briefly connect RST to GND twice to make it ready for loading.": "বোর্ডটি কম্পিউটারে লাগান। RST আর GND পিন অল্প সময়ের জন্য পরপর দুবার ছোঁয়ান, তাহলে বোর্ড তৈরি হবে।",
+  "Tick Auto-Flash, so that loading starts by itself.": "Auto-Flash-এ টিক দিন, তাহলে ফার্মওয়্যার নিজে থেকেই ঢুকতে শুরু করবে।",
+  "Wait for the success message, then unplug the board and plug it in again.": "সফল হওয়ার বার্তা আসা পর্যন্ত অপেক্ষা করুন। তারপর বোর্ড খুলে আবার লাগান।",
+  "The board stays ready for only about eight seconds. If nothing happens, connect RST to GND twice again.": "বোর্ড মাত্র আট সেকেন্ডের মতো তৈরি থাকে। কিছু না হলে RST আর GND আবার দুবার ছোঁয়ান।",
+  "The board does not show up in QMK Toolbox": "QMK Toolbox-এ বোর্ড দেখা যাচ্ছে না",
+  "On Windows, choose Install Drivers from the Tools menu in QMK Toolbox and try again. Also check that your cable can carry data and does not only charge.": "Windows হলে QMK Toolbox-এর Tools মেনু থেকে Install Drivers বেছে নিয়ে আবার চেষ্টা করুন। কেবলটি দিয়ে ডেটা যায় কি না, নাকি শুধু চার্জ হয়, তাও দেখুন।",
+  "Change what the keys do": "কোন কি কী করবে তা বদলান",
+  "Rebuild the firmware at kbfirmware.com with the pins from step 6, or edit the keymap in the full source (5.4 MB).": "ধাপ 6-এর পিন দিয়ে <1>kbfirmware.com</1>-এ নতুন ফার্মওয়্যার বানান, অথবা <3>পুরো সোর্স</3> (5.4 MB) নিয়ে তার <2>কিম্যাপ</2> বদলান।",
+
+  // 8
+  "Test every key": "প্রতিটি কি পরীক্ষা করুন",
+  "Test before you close the case, while the wires are easy to reach. Plug in the numpad, start the test and press each key once.": "কেস বন্ধ করার আগেই পরীক্ষা করুন, তখন তারে সহজে হাত যায়। নামপ্যাড লাগান, পরীক্ষা শুরু করুন আর প্রতিটি কি একবার চাপুন।",
+  "Start the test": "পরীক্ষা শুরু করুন", "Stop the test": "পরীক্ষা থামান",
+  "Any keyboard with these keys works, so you can try it now.": "এই কিগুলো আছে এমন যেকোনো কিবোর্ডেই চলে, তাই এখনই চেষ্টা করতে পারেন।",
+  "Test stopped.": "পরীক্ষা থেমেছে।", "Press every key on the numpad once.": "নামপ্যাডের প্রতিটি কি একবার চাপুন।",
+  "All 18 keys work. You can close the case.": "18টি কি-ই কাজ করছে। এবার কেস বন্ধ করতে পারেন।", "{n} of 18. Still to press: {keys}.": "18টির মধ্যে {n}টি হয়েছে। বাকি: {keys}।",
+  "A key that stays dark needs another look. Most often it is a loose joint.": "যে কি-টি রঙিন হয় না, সেটি আবার দেখুন। বেশির ভাগ সময় ঝালাই আলগা থাকে।",
+
+  // 9
+  "Close it up": "কেস বন্ধ করুন",
+  "Unplug the cable.": "কেবল খুলুন।", "Line up the USB port with the opening in the case.": "USB পোর্ট কেসের ফাঁকের সঙ্গে মেলান।",
+  "Lower the plate and fasten it with five screws.": "প্লেট নামিয়ে পাঁচটি স্ক্রু দিয়ে আটকান।",
+  "Push on the keycaps. Missing a symbol? Draw it with a marker, like ⌫, + and = here.": "কিক্যাপ চেপে বসান। কোনো চিহ্ন নেই? মার্কার দিয়ে আঁকুন, যেমন এখানে ⌫, + আর = আঁকা হয়েছে।",
+  "The back of the numpad with its USB-C port": "নামপ্যাডের পেছন দিক, USB-C পোর্টসহ", "The USB-C port in the back wall": "পেছনের USB-C পোর্ট",
+  "The finished numpad with small toy ducks on the keys": "তৈরি নামপ্যাড, কি-র ওপর ছোট খেলনা হাঁস", "Done, and already in use": "তৈরি, আর ব্যবহারও শুরু",
+
+  // Help and footer
+  "When something does not work": "কোনো কিছু কাজ না করলে",
+  "The computer does not see it": "কম্পিউটার নামপ্যাড পাচ্ছে না", "Try another USB cable or port. Some cables only charge.": "অন্য USB কেবল বা পোর্ট দিয়ে দেখুন। কিছু কেবলে শুধু চার্জ হয়।",
+  "One key is dead": "একটি কি কাজ করছে না", "Check its two solder joints and its diode. The stripe must face the row wire.": "তার দুটি ঝালাই আর ডায়োড দেখুন। ডায়োডের দাগ সারির তারের দিকে থাকতে হবে।",
+  "A whole row or column is dead": "পুরো একটি সারি বা কলাম কাজ করছে না", "Check the wire from that line to the board.": "সেই সারি বা কলাম থেকে বোর্ডে যাওয়া তারটি দেখুন।",
+  "The wrong character appears": "ভুল অক্ষর লেখা হয়", "Two wires are probably swapped. Compare them with the table in step 6.": "সম্ভবত দুটি তার অদলবদল হয়েছে। ধাপ 6-এর তালিকার সঙ্গে মিলিয়ে দেখুন।",
+  "Two keys react to one press": "এক কি চাপলে দুটি কাজ করে", "Look for solder or bare wire that touches where it should not.": "কোথাও সোল্ডার বা খোলা তার ভুল জায়গায় লেগে আছে কি না দেখুন।",
+  "One press types twice": "একবার চাপলে দুবার লেখা হয়",
+  "Solder that switch again. If it stays, raise DEBOUNCING_DELAY in config.h, which is now 5.": "সুইচটি আবার ঝালাই করুন। তাতেও না হলে config.h ফাইলে DEBOUNCING_DELAY বাড়ান। এখন এটি 5।",
+  "Designed and built by Taisur Rubayet.": "ডিজাইন ও তৈরি: Taisur Rubayet।",
+  "Made with Keyboard Layout Editor, Plate Builder, Tinkercad, Keyboard Firmware Builder and QMK. QMK is under the GNU GPL 2.0 or later.": "বানাতে ব্যবহার হয়েছে <1>Keyboard Layout Editor</1>, <2>Plate Builder</2>, <3>Tinkercad</3>, <4>Keyboard Firmware Builder</4> আর <5>QMK</5>। QMK-এর লাইসেন্স <6>GNU GPL 2.0 বা পরের সংস্করণ</6>।"
+};
